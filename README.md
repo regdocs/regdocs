@@ -12,13 +12,13 @@ I'm **Jayanta**, an admirer of all things Computer Science.
 #### 🚀 Latest releases I've contributed to
 
 
-- [frappe/press @ v0.237.0](https://github.com/frappe/press/releases/tag/v0.237.0) (today)
-- [frappe/frappe @ v16.62.2](https://github.com/frappe/frappe/releases/tag/v16.62.2) (today)
-- [frappe/helpdesk @ v15.2.1](https://github.com/frappe/helpdesk/releases/tag/v15.2.1) (1 week ago)
+- [frappe/frappe @ v16.63.1](https://github.com/frappe/frappe/releases/tag/v16.63.1) (today)
+- [frappe/helpdesk @ v16.3.0](https://github.com/frappe/helpdesk/releases/tag/v16.3.0) (today)
+- [frappe/press @ v0.238.2](https://github.com/frappe/press/releases/tag/v0.238.2) (today)
 
 #### ⤵️ Recent work
 
 
-- [frappe/press](https://github.com/frappe/press) ➔ **[feat(roles): Add All Repositories role toggle (backport #8307)](https://github.com/frappe/press/pull/8309)** - 6 days ago
-- [frappe/press](https://github.com/frappe/press) ➔ **[feat(roles): Add All Repositories toggle and repository resources](https://github.com/frappe/press/pull/8307)** - 6 days ago
-- [frappe/press](https://github.com/frappe/press) ➔ **[fix(dashboard): Rename role permission to All Benches (backport #8304)](https://github.com/frappe/press/pull/8306)** - 6 days ago
+- [frappe/press](https://github.com/frappe/press) ➔ **[feat(roles): Add All Repositories role toggle (backport #8307)](https://github.com/frappe/press/pull/8309)** - 1 week ago
+- [frappe/press](https://github.com/frappe/press) ➔ **[feat(roles): Add All Repositories toggle and repository resources](https://github.com/frappe/press/pull/8307)** - 1 week ago
+- [frappe/press](https://github.com/frappe/press) ➔ **[fix(dashboard): Rename role permission to All Benches (backport #8304)](https://github.com/frappe/press/pull/8306)** - 1 week ago
