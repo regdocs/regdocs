@@ -12,13 +12,13 @@ I'm **Jayanta**, an admirer of all things Computer Science.
 #### 🚀 Latest releases I've contributed to
 
 
-- [frappe/press @ v0.244.1](https://github.com/frappe/press/releases/tag/v0.244.1) (today)
-- [frappe/frappe @ v16.65.0](https://github.com/frappe/frappe/releases/tag/v16.65.0) (today)
-- [frappe/helpdesk @ v16.3.0](https://github.com/frappe/helpdesk/releases/tag/v16.3.0) (5 days ago)
+- [frappe/press @ v0.249.0](https://github.com/frappe/press/releases/tag/v0.249.0) (today)
+- [frappe/frappe @ v16.65.0](https://github.com/frappe/frappe/releases/tag/v16.65.0) (1 day ago)
+- [frappe/helpdesk @ v16.3.0](https://github.com/frappe/helpdesk/releases/tag/v16.3.0) (6 days ago)
 
 #### ⤵️ Recent work
 
 
-- [frappe/press](https://github.com/frappe/press) ➔ **[feat(troubleshoot): List past conversations after a reload](https://github.com/frappe/press/pull/8462)** - today
-- [frappe/press](https://github.com/frappe/press) ➔ **[fix(dashboard): Send the picked team with Troubleshoot's requests](https://github.com/frappe/press/pull/8460)** - today
-- [frappe/press](https://github.com/frappe/press) ➔ **[feat(troubleshoot): Add an AI assistant for site issues (backport #8441)](https://github.com/frappe/press/pull/8459)** - today
+- [frappe/press](https://github.com/frappe/press) ➔ **[feat(troubleshoot): Read GitHub code through the user's browser](https://github.com/frappe/press/pull/8479)** - today
+- [frappe/press](https://github.com/frappe/press) ➔ **[feat(troubleshoot): Press Roles, context limits, UI (backport #8472)](https://github.com/frappe/press/pull/8477)** - 1 day ago
+- [frappe/press](https://github.com/frappe/press) ➔ **[feat(troubleshoot): Press Roles, context limits and UI polish](https://github.com/frappe/press/pull/8472)** - 1 day ago
